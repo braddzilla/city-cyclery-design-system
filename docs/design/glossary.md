@@ -17,7 +17,8 @@ if that differs.
 
 | Term | Means | Also called |
 |---|---|---|
-| *Example (Acme):* Shelf | The horizontal scrolling row of cards on a home screen | `Carousel` in the code |
+| Store status | The label showing whether the bike shop is open, which links to the store hours. Working name | |
+| Store hours | The table of the shop's opening times. Separate from Store status | |
 
 # Part 2 · Kit terms
 

@@ -46,7 +46,17 @@ with it.
 
 ## Component tokens
 
-The Component collection starts empty. Naming and when to add one: `token_conventions`
+The Component collection holds one set, `control`: 16 colour tokens, shared by checkbox, radio and
+toggle. Reuse them before adding more.
+
+| Variant | States | Elements |
+|---|---|---|
+| `control/base/unchecked` | `default`, `hover`, `pressed`, `disabled` | `background`, `border` |
+| `control/base/checked` | `default`, `hover`, `pressed`, `disabled` | `background`, `ink` |
+
+The `❖  Checkbox - 🖍️` page holds `forms/checkbox`, in progress. It has no CRD yet.
+
+Naming and when to add one: `token_conventions`
 § Component names and § Adding a token.
 
 **Components bind `background/structure/*`, never `background/surface/*`.** Surface is the page
@@ -125,6 +135,15 @@ Each rule, and the question it raises for every new component.
   that stops partway round the curve.
 - **Icon and label rows centre on the cross axis.**
 - **Interactive targets are at least 24×24** (`docs/design/accessibility.md`).
+
+## About the designer
+
+- **Role**: product designer with some design system experience. Explain only the less common
+  ideas.
+- **Platforms**: web.
+- **First component**: Store status, a label showing whether the City Cyclery bike shop is open,
+  which also links to a table of store hours. The table is a separate component.
+- **Being challenged**: direct and brisk. Always ask for their reasons.
 
 ---
 
